@@ -194,7 +194,7 @@
 
     #intro {
         display: flex;
-        flex-wrap: wrap;
+        flex-direction: column;
         max-width: 25rem;
         margin: 0 auto;
     }
