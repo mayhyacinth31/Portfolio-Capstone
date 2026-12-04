@@ -79,6 +79,8 @@
         --dk-accent-blue: #1A42BA;
         --black: #17171A;
         --white: #F5F2EB;
+        --offwhite: #cde2ee;
+        --figure-shadow: rgba(19, 19, 21, 0.4);
         --h-font: "Special Elite";
         --p-font: "Inter";
         --sm-space: 1rem;
@@ -99,7 +101,7 @@
 @layer layout{
 
     body {
-        background-color: var(--black);
+        background-color: var(--accent-blue);
         max-width: 100vw;
         text-align: center;
     }
@@ -115,10 +117,11 @@
     .wrapper {
         inline-size: minmax(90vw, 80rem);
         margin-inline: auto;
-        background-color: var(--white);
+        background-image: url(images/lightmode_bg.png);
+        background-size: cover;
         padding: var(--md-space);
         justify-items: center;
-        border: 5px solid var(--black);
+        border: 5px solid var(--dk-accent-blue);
         border-radius: var(--brd-radius);
     }
 
@@ -129,7 +132,7 @@
         grid-template-columns: minmax(15rem, auto) 1fr;
         grid-template-rows: 1fr 1fr;
         align-items:center;
-        background: var(--black);
+        background: var(--offwhite);
         max-height: var(--exlrg-space);
         justify-content: baseline;
     }
@@ -139,7 +142,7 @@
         font-size: 3.2rem;
         padding-left: var(--sm-space);
         padding-top: var(--md-space);
-        color: var(--main-blue);
+        color: var(--dk-accent-blue);
         grid-row: 1;
         text-align: left;
     }
@@ -170,7 +173,7 @@
     li a {
         text-decoration: none;
         padding: var(--sm-space);
-        color: var(--white)
+        color: var(--black);
     }
     main p, footer p {
         font-family: var(--p-font);
@@ -186,8 +189,9 @@
         font-family: var(--p-font);
     }
 
-    a:hover{
-        color: var(--white)
+    nav li:hover a, nav li a:hover{
+        color: var(--white);
+        transition: color var(--dur) ease;
     }
 
     a:focus, input:focus, textarea:focus{
@@ -197,7 +201,7 @@
 
     #intro {
         display: flex;
-        flex-wrap: wrap;
+        flex-direction: column;
         max-width: 25rem;
         margin: 0 auto;
     }
@@ -222,6 +226,13 @@
         max-width: 20rem;
         padding: var(--sm-space);
         border-radius: 2rem;
+    }
+
+    figure{
+        background-color: var(--figure-shadow);
+        padding: 2rem;
+        border-radius: 10%;
+        margin: 2rem;
     }
 
     #illustration {
@@ -255,9 +266,21 @@
         
     }
 
+    video {
+        max-width: 80vw;
+    }
+
+    #video h3 {
+        text-align: center;
+    }
+
 
     #video p {
         text-align: center;
+    }
+
+    picture img{
+        max-width: 15rem;
     }
 
 }
@@ -326,7 +349,7 @@
         color: var(--white);
     }
 
-    input:invalid{
+    input:user-invalid{
         border: 5px solid red;
     }
 
@@ -365,9 +388,14 @@
     }
 
     .offcanvas a{ 
-        color: var(--white); 
+        color: var(--black); 
         text-decoration:none; 
-        font-size: 18px; }
+        font-size: 18px; 
+    }
+
+    .offcanvas a:hover {
+        color: var(--white);
+    }
 
 
 
@@ -406,7 +434,7 @@
         pointer-events: none; 
     }
 
-        .close-menu {
+    .close-menu {
         position: absolute;
         top: 15px;
         right: 20px;
@@ -443,9 +471,9 @@
     }
 
     .card{
-        border: 3px solid var(--dk-accent-blue);
+        /* border: 3px solid var(--dk-accent-blue); */
         border-radius: var(--brd-radius);
-        background-color: var(--white);
+        background-image: linear-gradient(var(--offwhite), var(--accent-blue));
         margin: var(--sm-space);
         padding: var(--sm-space);
         text-align: center;
@@ -562,7 +590,7 @@
     .hidden {
         visibility: hidden;
     }
-    li:hover {
+    nav li:hover {
         background-color: var(--dk-accent-blue);
     }
     li a:focus {
@@ -728,6 +756,10 @@
         grid-template-columns: 1fr 1fr;
     }
 
+    video {
+        max-width: 60vw;
+    }
+
 }
 /* media queries - large */
 @media only screen and (min-width: 1250px){
@@ -774,7 +806,8 @@
 
 @media (prefers-color-scheme: dark){
     .wrapper {
-        background-color: var(--black);
+        background-image: url(images/mobile_bg.png);
+        background-size:cover;
         color: var(--white);
         
     }
@@ -786,6 +819,22 @@
 
     .callout p {
         color: var(--black);
+    }
+
+    header {
+        background-color: var(--black);
+    }
+
+    h1 {
+        color: var(--main-blue);
+    }
+
+    li a {
+        color: var(--white);
+    }
+
+    a:hover {
+        color: white;
     }
 }
 
