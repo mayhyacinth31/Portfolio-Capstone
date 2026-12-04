@@ -301,7 +301,7 @@
 @scope (header) to (main){
     p {
         padding: var(--md-space) 0 var(--md-space) var(--sm-space);
-        color: var(--accent-blue);
+        color: var(--main-blue);
         grid-row: 2;
         grid-column: 1;
         text-align: left;
@@ -717,6 +717,8 @@
         grid-template-rows: 1fr 1fr;
     }
 
+
+
     .wrapper {
         width: 85vw;
         padding: var(--md-space);
@@ -843,6 +845,14 @@
 
     header {
         background-color: var(--black);
+    }
+
+    header p {
+        color:var(--accent-blue);
+    }
+
+    nav li:hover a, nav li a:hover{
+        transition: color var(--dur) ease;
     }
 
     h1 {
