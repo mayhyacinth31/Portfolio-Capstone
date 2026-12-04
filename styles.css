@@ -137,6 +137,10 @@
         justify-content: baseline;
     }
 
+    header > a {
+        text-decoration: none;
+    }
+
     h1{
         font-family: var(--h-font);
         font-size: 3.2rem;
@@ -243,6 +247,10 @@
     #design {
         display: grid;
         border-bottom: var(--divider);
+    }
+
+    figcaption {
+        text-align: center;
     }
 
     #about-img {
@@ -607,6 +615,10 @@
             }    
         }
 
+    .slide-up {
+        animation: translate(20px) 2s;
+    }
+
     .nav-toggle:checked ~ .offcanvas{
         transform: translateX(0);
     }
@@ -713,7 +725,7 @@
     }
 
     img {
-        max-width: 25rem;
+        max-width: 20rem;
     }
 
     .nav {
@@ -772,6 +784,10 @@
 
     #intro {
         align-self: flex-start;
+    }
+
+    img {
+        max-width: 25rem;
     }
 
     
