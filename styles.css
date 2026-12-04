@@ -833,6 +833,8 @@
 
 @media (prefers-color-scheme: dark){
 
+    
+
     .bar {
         background: var(--white);
     }
@@ -888,6 +890,13 @@
     a:hover {
         color: white;
     }
+
+    @media only screen and (min-width: 960px){
+        .offcanvas {
+            background: none;
+        }
+    }
+    
 }
 
 @supports (overflow-x: clip){
