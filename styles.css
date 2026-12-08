@@ -200,7 +200,7 @@
         font-family: var(--p-font);
     }
 
-    nav li:hover a, nav li a:hover{
+    nav li:hover, nav li a:hover{
         color: var(--white);
         transition: color var(--dur) ease;
     }
@@ -912,6 +912,9 @@
         color: var(--white);
     }
 
+    li a:hover{
+        color: var(--black);
+    }
     
     a {
         color: var(--accent-blue);

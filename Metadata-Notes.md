@@ -40,3 +40,14 @@ Structured Data:
 -------------------
 JSON-LD is not currently appropriate as the site is not taking in much user information. Read more here https://www.ibm.com/think/topics/structured-vs-unstructured-data
 
+Validation:
+-------------------
+
+
+Ranking-claim limits:
+-------------------
+
+
+AI Disclosure:
+-------------------
+No meaningful AI was used for this assignment.
