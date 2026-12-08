@@ -80,7 +80,8 @@
         --black: #17171A;
         --white: #F5F2EB;
         --offwhite: #cde2ee;
-        --figure-shadow: rgba(19, 19, 21, 0.4);
+        --figure-shadow: rgba(21, 21, 32, 0.4);
+        --light-shadow: rgba(242, 249, 255, 0.8);
         --h-font: "Special Elite";
         --p-font: "Inter";
         --sm-space: 1rem;
@@ -91,6 +92,7 @@
         --brd-radius: 10px;
         --dur: .25s;
         --divider: 5px dashed var(--accent-blue);
+        --gradient: linear-gradient(to top, var(--accent-blue), var(--dk-accent-blue));
         
     }
 }
@@ -102,7 +104,8 @@
 
 
     body {
-        background-color: var(--accent-blue);
+        background-image: url(images/background_graphic.png);
+        background-size: cover;
         max-width: 100vw;
         text-align: center;
     }
@@ -121,7 +124,7 @@
     .wrapper {
         inline-size: minmax(90vw, 80rem);
         margin-inline: auto;
-        background-image: url(images/lightmode_bg.png);
+        background-color: rgba(167, 223, 255, 0.8);
         background-size: cover;
         padding: var(--md-space);
         justify-items: center;
@@ -215,7 +218,6 @@
     }
 
     .logo-intro {
-        background-image: linear-gradient(to top, var(--accent-blue), var(--dk-accent-blue));
         height: var(--exlrg-space);
     }
 
@@ -237,7 +239,7 @@
     }
 
     figure{
-        background-color: var(--figure-shadow);
+        background-color: var(--light-shadow);
         padding: 2rem;
         border-radius: 10%;
         margin: 2rem;
@@ -262,9 +264,21 @@
     }
 
 
+    a:visited {
+        color: var(--dk-accent-blue);
+    }
+
+    main a:hover {
+        color: var(--white);
+        background-color: var(--main-blue);
+        padding: .5rem;
+        border-radius: 10px;
+    }
+
+
     footer {
         min-height: var(--lrg-space);
-        background-image: linear-gradient(to bottom, var(--accent-blue), var(--dk-accent-blue));
+        /* background-image: linear-gradient(to bottom, var(--accent-blue), var(--dk-accent-blue)); */
     }
 
     footer p {
@@ -479,6 +493,7 @@
         z-index: 1000;
     }
 
+
     /*CONTAINER HERE  -  default is mobile-first and still works as needed. The 
     only changes are of the layout within the container itself, the content remains the same*/
     .card-container {
@@ -664,6 +679,13 @@
 
 }
 
+/* Added mobile/extra small screen for the background image */
+@media only screen and (max-width: 680px){
+    body{
+        background-size: contain;
+    }
+}
+
 /* media queries - medium */
 @media only screen and (min-width: 960px){
     @layer navigation-edit {
@@ -722,7 +744,9 @@
         grid-template-rows: 1fr 1fr;
     }
 
-
+    body{
+        background-size: cover;
+    }
 
     .wrapper {
         width: 85vw;
@@ -856,7 +880,7 @@
     }
 
     .wrapper {
-        background-image: url(images/mobile_bg.png);
+        background-color: rgb(23, 23, 26, 0.8);
         background-size:cover;
         color: var(--white);
         
@@ -887,8 +911,21 @@
         color: var(--white);
     }
 
-    a:hover {
-        color: white;
+    
+    a {
+        color: var(--accent-blue);
+    }
+
+    main a:hover{
+        background-color: var(--dk-accent-blue);
+    }
+
+    a:visited{
+        color: var(--accent-blue);
+    }
+
+    figure {
+        background-color: var(--figure-shadow);
     }
 
     @media only screen and (min-width: 960px){
@@ -896,7 +933,7 @@
             background: none;
         }
     }
-    
+
 }
 
 @supports (overflow-x: clip){
