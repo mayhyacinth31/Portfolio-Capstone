@@ -42,11 +42,13 @@ JSON-LD is not currently appropriate as the site is not taking in much user info
 
 Validation:
 -------------------
-
+https://pagespeed.web.dev/analysis/https-mayhyacinth31-github-io-Portfolio-Capstone-index-html/godvcfdcn9sondyfs79pv1?form_factor=mobile
 
 Ranking-claim limits:
 -------------------
+"robots.txt is valid" - When the file is not done correctly, crawlers will have a difficult time understanding the site. My website, however does not utilize this feature.
 
+"rel=canonical" - Helps the browser choose which URL to show in the search results. Not needed for my site as the lack of is not affecting my site negatively.
 
 AI Disclosure:
 -------------------
