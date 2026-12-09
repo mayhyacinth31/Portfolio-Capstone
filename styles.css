@@ -88,7 +88,7 @@
         --md-space: 2rem;
         --lrg-space: 5rem;
         --exlrg-space: 15rem;
-        --focus:  5px solid var(--accent-blue);
+        --focus:  5px solid var(--offwhite);
         --brd-radius: 10px;
         --dur: .25s;
         --divider: 5px dashed var(--accent-blue);
@@ -183,7 +183,8 @@
 
     li a {
         text-decoration: none;
-        padding: var(--sm-space);
+        padding-right: var(--sm-space);
+        padding-left: var(--sm-space);
         color: var(--black);
     }
     main p, footer p {
@@ -200,12 +201,12 @@
         font-family: var(--p-font);
     }
 
-    nav li:hover, nav li a:hover{
+    nav li:hover a, nav li a:hover{
         color: var(--white);
         transition: color var(--dur) ease;
     }
 
-    a:focus, input:focus, textarea:focus{
+    a:focus li, input:focus, textarea:focus{
         border: var(--focus);
         border-radius: var(--brd-radius);
     }
@@ -271,7 +272,6 @@
     main a:hover {
         color: var(--white);
         background-color: var(--main-blue);
-        padding: .5rem;
         border-radius: 10px;
     }
 
@@ -875,7 +875,7 @@
     }
 
     .offcanvas li:hover {
-        background: var(--accent-blue);
+        background: var(--offwhite);
         color: var(--black);
         font-weight: 700;
     }
@@ -912,9 +912,11 @@
         color: var(--white);
     }
 
-    li a:hover{
+     nav li:hover a, nav li a:hover{
         color: var(--black);
+        background-color: var(--offwhite);
     }
+    
     
     a {
         color: var(--accent-blue);
