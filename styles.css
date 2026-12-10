@@ -192,7 +192,7 @@
         color: var(--black);
     }
 
-    main a{
+    .link{
         padding:.5rem;
     }
 
@@ -479,8 +479,6 @@
     /*CONTAINER HERE  -  default is mobile-first and still works as needed. The 
     only changes are of the layout within the container itself, the content remains the same*/
     .card-container {
-
-        container-type: inline-size;
         width: clamp(40vw, 60vw, 80vw);
     }
 
@@ -503,25 +501,18 @@
 
 
 
-    @container (width > 40vw){
+    @container (width > 600px){
         .card{
             display: flex;
             flex-wrap: wrap;
             text-align: center;
         }
-        .card img {
-            width: clamp(15vw, 20vw, 30vw);
-            border-radius: var(--brd-radius);
-        }
-        .card button {
+
+        .button {
             width: min(20rem, 100%);
-            height: 3rem;
-            background-color: var(--black);
+            height: 2rem;
         }
 
-        .card section {
-            margin: 0 auto;
-        }
 
         .card p{
             padding: 0rem 0rem 1rem 0rem;
@@ -529,14 +520,39 @@
 
        
     }
+            
 
-    .button {
-        border: 5px solid var(--black);
+    .card section {
+        margin: 0 auto;
+    }
+
+    .button{
+        background-color: var(--black);
+        border: 3px solid var(--black);
         border-radius: var(--brd-radius);
         color: var(--white);
-        padding: 2px;
-        width:8rem;
+        padding: 2px 5rem;
+        text-decoration: none;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
     }
+
+    .button:visited{
+        color: var(--white);
+    }
+
+    .card img {
+            width: clamp(15vw, 20vw, 30vw);
+            border-radius: var(--brd-radius);
+    }
+
+    .card a {
+        color: var(--white);
+    }
+
+
 
 
 }
@@ -604,7 +620,7 @@
         color: var(--yellow);
     }
 
-    a:visited{
+    .link:visited{
         color: var(--dk-accent-blue);
     }
 
@@ -644,7 +660,6 @@
 
     .button:focus {
         border: var(--focus);
-        padding: 4px;
     }
 
     .link:hover {
@@ -861,14 +876,10 @@
         color: var(--white);
         
     }
-    .card, .callout {
+    .card{
         background-color: var(--white);
         color: var(--dk-accent-blue);
         border-color: var(--accent-blue);
-    }
-
-    .callout p {
-        color: var(--black);
     }
 
     header {
@@ -887,13 +898,17 @@
         color: var(--white);
     }
 
-    
     a {
         color: var(--accent-blue);
     }
 
+    
+    .link {
+        color: var(--accent-blue);
+    }
 
-    a:visited{
+
+    .link:visited{
         color: var(--accent-blue);
     }
 
