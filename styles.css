@@ -307,7 +307,7 @@
 @scope (header) to (main){
     p {
         padding: var(--md-space) 0 var(--md-space) var(--sm-space);
-        color: var(--main-blue);
+        color: var(--dk-accent-blue);
         grid-row: 2;
         grid-column: 1;
         text-align: left;
@@ -876,7 +876,7 @@
     }
 
     header p {
-        color:var(--accent-blue);
+        color:var(--main-blue);
     }
 
     h1 {
