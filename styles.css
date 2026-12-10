@@ -233,9 +233,7 @@
     }
 
     img {
-        max-width: 20rem;
         padding: var(--sm-space);
-        border-radius: 2rem;
     }
 
     figure{
@@ -480,10 +478,10 @@
     only changes are of the layout within the container itself, the content remains the same*/
     .card-container {
         width: clamp(40vw, 60vw, 80vw);
+        container-type: inline-size;
     }
 
     .card{
-        /* border: 3px solid var(--dk-accent-blue); */
         border-radius: var(--brd-radius);
         background-image: linear-gradient(var(--offwhite), var(--accent-blue));
         margin: var(--sm-space);
@@ -501,7 +499,9 @@
 
 
 
-    @container (width > 600px){
+    @container (min-width: 600px){
+
+
         .card{
             display: flex;
             flex-wrap: wrap;
@@ -509,7 +509,6 @@
         }
 
         .button {
-            width: min(20rem, 100%);
             height: 2rem;
         }
 
@@ -537,6 +536,7 @@
         justify-content: center;
         text-align: center;
         align-items: center;
+        width: 0;
     }
 
     .button:visited{
@@ -544,8 +544,8 @@
     }
 
     .card img {
-            width: clamp(15vw, 20vw, 30vw);
-            border-radius: var(--brd-radius);
+        width: clamp(15vw, 20vw, 30vw);
+        border-radius: var(--brd-radius);
     }
 
     .card a {
@@ -897,12 +897,11 @@
     li {
         color: var(--white);
     }
-
-    a {
+    
+    nav a {
         color: var(--accent-blue);
     }
 
-    
     .link {
         color: var(--accent-blue);
     }
