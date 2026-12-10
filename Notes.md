@@ -1,3 +1,8 @@
+NOTES 12/9/26
+AI DISCLOSURE:
+- My CSS was inserted into AI in order to locate pieces of repeated code and reduce redundancy. The AI suggested removing and combining code where applicable. Before following what the AI said, I made sure to check to see if it would actually be appropriate. After each edit, I would also refresh the page in the browser to ensure that the edits did not cause layout issues.
+
+
 ADDITIONAL CHECKS 11/16/26:
 - Browser size checks done at 500, 940, and 1400px. All components react as expected and sizing stays appropriate. Input the site to Lighthouse automated testing and received back that the site was working and scores a 95 for performance with notes on image and font cache loading.
 
